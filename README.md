@@ -1,2 +1,2 @@
-# IPIMP
-Instances and code for IPIMP
+# IJIMP
+Instances and code for IJIMP
