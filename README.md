@@ -1,2 +1,2 @@
 # IJIMP
-Instances and code for IJIMP
+Instances and codes for IJIMP
